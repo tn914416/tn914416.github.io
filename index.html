@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tn914416 — 個人網站</title>
+<meta name="description" content="tn914416 的個人網站：KVideo 台灣客製版、施達日照交通車倒數看板、咖波小幫手 Discord Bot。">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:#fdf3e3;color:#4a2f1b;line-height:1.7}
+  .wrap{max-width:860px;margin:0 auto;padding:48px 20px 64px}
+  header{text-align:center;margin-bottom:40px}
+  .avatar{font-size:64px}
+  h1{font-size:2rem;margin:8px 0}
+  .tag{color:#8a6a4a}
+  .card{background:#fffaf0;border:1px solid #f0dcbc;border-top:6px solid #e07b1f;border-radius:18px;padding:24px;margin-bottom:20px;box-shadow:0 2px 10px rgba(160,100,30,.08)}
+  .card.purple{border-top-color:#8e5bb5;background:#fdf4ff}
+  .card h2{font-size:1.3rem;margin-bottom:8px}
+  .card ul{margin:8px 0 8px 20px}
+  a{color:#c45f0a;text-decoration:none;font-weight:600}
+  a:hover{text-decoration:underline}
+  .links{margin-top:12px;display:flex;gap:16px;flex-wrap:wrap}
+  footer{text-align:center;color:#8a6a4a;margin-top:40px;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="avatar">🐱</div>
+    <h1>你好，我是 tn914416</h1>
+    <p class="tag">來自台灣台北，喜歡把日常問題做成好用的工具：免費、實用、自己架、自己維護。</p>
+  </header>
+
+  <section class="card">
+    <h2>🎬 KVideo 台灣客製版</h2>
+    <p>個人影音平台的台灣在地化版本。</p>
+    <ul>
+      <li>繁體／簡體同時搜尋，台灣片名對照（玩命關頭 ↔ 速度與激情）</li>
+      <li>類型／年份／語系篩選，同片多來源合併一卡，畫質＋流暢度排序</li>
+      <li>外掛字幕自動搜尋、「對嘴校正」一按對齊，全站繁體中文</li>
+      <li>源健康檢查與全站同步，電腦手機功能一致</li>
+    </ul>
+    <div class="links">
+      <a href="https://kvideo-ejh.pages.dev">線上看 →</a>
+      <a href="https://github.com/tn914416/KVideo">GitHub →</a>
+    </div>
+  </section>
+
+  <section class="card purple">
+    <h2>🚌 施達日照交通車倒數看板</h2>
+    <p>家屬不用等 LINE 通知，打開看板就能看到每位長輩的抵達倒數。</p>
+    <ul>
+      <li>公車式累計模型：當前段倒數、停留凍結、鐘點即時後移</li>
+      <li>GPS 15 秒回傳，前後點位判定停等，紅燈不亂跳</li>
+      <li>1,150 次真實報站紀錄校準，±1 分鐘命中率 90.9%</li>
+    </ul>
+    <div class="links">
+      <a href="https://tn914416.github.io/shida-countdown/board.html">開啟看板 →</a>
+      <a href="https://github.com/tn914416/shida-countdown">GitHub →</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🤖 咖波小幫手 Discord Bot</h2>
+    <p>跑在免費主機上的 Discord bot，另有備援站待命，主站掛了自動接手。</p>
+  </section>
+
+  <section class="card">
+    <h2>🛠️ 常用技術</h2>
+    <p>Cloudflare Workers / Pages / D1・GitHub Pages・Node.js・Python・Discord Bot・GPS / OwnTracks</p>
+    <div class="links"><a href="https://github.com/tn914416">GitHub 個人頁 →</a></div>
+  </section>
+
+  <footer>tn914416 · 台灣台北</footer>
+</div>
+</body>
+</html>
